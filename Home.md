@@ -9,5 +9,5 @@ Pylint: <a href="https://pylint.readthedocs.io/en/latest/user_guide/usage/run.ht
 Article about Breakout game design:<br/>
   <a href="https://www.gamedeveloper.com/design/breaking-down-breakout-system-and-level-design-for-breakout-style-games">
 https://www.gamedeveloper.com/design/breaking-down-breakout-system-and-level-design-for-breakout-style-games</a><br/>
-
+Geeks for Geeks Article about creating a breakout game in Python:<br/> <a href="https://www.geeksforgeeks.org/create-breakout-game-using-python/">https://www.geeksforgeeks.org/create-breakout-game-using-python/</a>
 </p>
