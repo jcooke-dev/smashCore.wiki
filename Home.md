@@ -1,13 +1,23 @@
 <h1>Welcome to the SmashCore wiki!</h1>
 
-<h2>Resource Links</h2>
-<p>
-PyGame Documentation: <a href="https://www.pygame.org/docs/">https://www.pygame.org/docs/</a><br/>
-Bandit:  <a href="https://bandit.readthedocs.io/en/latest/">https://bandit.readthedocs.io/en/latest/</a><br/>
-Pylint: <a href="https://pylint.readthedocs.io/en/latest/user_guide/usage/run.html">https://pylint.readthedocs.io/en/latest/user_guide/usage/run.html</a>
-<br/>
-Article about Breakout game design:<br/>
-  <a href="https://www.gamedeveloper.com/design/breaking-down-breakout-system-and-level-design-for-breakout-style-games">
-https://www.gamedeveloper.com/design/breaking-down-breakout-system-and-level-design-for-breakout-style-games</a><br/>
-Geeks for Geeks Article about creating a breakout game in Python:<br/> <a href="https://www.geeksforgeeks.org/create-breakout-game-using-python/">https://www.geeksforgeeks.org/create-breakout-game-using-python/</a>
-</p>
+<h2>Game Design</h2>
+<ul>
+ <li>PyGame Documentation: <a href="https://www.pygame.org/docs/">https://www.pygame.org/docs/</a></li>
+ <li>Breakout game design: 
+  <a href="https://www.gamedeveloper.com/design/breaking-down-breakout-system-and-level-design-for-breakout-style-games">Breaking Down Breakout: System And Level Design For Breakout-style Games</a></li>
+  <li>Geeks for Geeks Article: <a href="https://www.geeksforgeeks.org/create-breakout-game-using-python/">Create Breakout Game using Python</a></li>
+</ul>
+
+<h2>Code Analysis/Security</h2>
+<ul>
+  <li><a href="https://bandit.readthedocs.io/en/latest/">Bandit</a></li>
+  <li><a href="https://pylint.readthedocs.io/en/latest/user_guide/usage/run.html">Pylint</a></li>
+</ul>
+
+<h2>Sound</h2>
+<ul>
+  <li><a href="https://pixabay.com/music/search/retro%20game/">Retro Game Music | No Copyright Song & MP3 Free Downloads - Pixabay</a>
+</li>
+  <li><a href="https://www.youtube.com/watch?v=kY5NaFXL75A&list=PL1OILsnU-CWlFTPd9pqlBgGtqSBw5aXIq">100 💜 Heartbound OST 💛 Meandering Shadows - YouTube</a></li>
+</ul>
+
