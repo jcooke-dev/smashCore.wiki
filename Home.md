@@ -6,6 +6,8 @@
  <li>Breakout game design: 
   <a href="https://www.gamedeveloper.com/design/breaking-down-breakout-system-and-level-design-for-breakout-style-games">Breaking Down Breakout: System And Level Design For Breakout-style Games</a></li>
   <li>Geeks for Geeks Article: <a href="https://www.geeksforgeeks.org/create-breakout-game-using-python/">Create Breakout Game using Python</a></li>
+  <li>OrkSlayer GameDev: <a href="https://www.youtube.com/watch?v=vR0oxxDsWN0">Adjust Transparency with Alpha Channels</a></li>
+  <li>MakeUseOf: <a href="https://www.makeuseof.com/design-and-create-levels-in-pygame/">Design and Create Levels in Pygame</a></li>
 </ul>
 
 <h2>Code Analysis/Security</h2>
@@ -14,10 +16,11 @@
   <li><a href="https://pylint.readthedocs.io/en/latest/user_guide/usage/run.html">Pylint</a></li>
 </ul>
 
-<h2>Sound</h2>
+<h2>Sound/Assets</h2>
 <ul>
   <li><a href="https://pixabay.com/music/search/retro%20game/">Retro Game Music | No Copyright Song & MP3 Free Downloads - Pixabay</a>
 </li>
   <li><a href="https://www.youtube.com/watch?v=kY5NaFXL75A&list=PL1OILsnU-CWlFTPd9pqlBgGtqSBw5aXIq">100 💜 Heartbound OST 💛 Meandering Shadows - YouTube</a></li>
+  <li><a href="https://itch.io/game-assets/free/tag-2d/tag-sprites">Free Music and Assets | No Copyright - itch.io</a></li>
 </ul>
 
