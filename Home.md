@@ -25,3 +25,9 @@
   <li><a href="https://itch.io/game-assets/free/tag-2d/tag-sprites">Free Music and Assets | No Copyright - itch.io</a></li>
 </ul>
 
+<h2>Assignments</h2>
+<ul>
+  <li>Project Plan</li>
+  <li><a href="https://umuc365-my.sharepoint.com/:w:/g/personal/arauscher_student_umgc_edu/Ebuu3z_O4_RCpEX-AhN-9ysBHtKfdLj4hPlOP44oQXvPLQ?e=FhwxMD">Project Design</a></li>
+</ul>
+
