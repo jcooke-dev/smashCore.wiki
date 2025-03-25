@@ -5,6 +5,7 @@
  <li>PyGame Documentation: <a href="https://www.pygame.org/docs/">https://www.pygame.org/docs/</a></li>
  <li>Breakout game design: 
   <a href="https://www.gamedeveloper.com/design/breaking-down-breakout-system-and-level-design-for-breakout-style-games">Breaking Down Breakout: System And Level Design For Breakout-style Games</a></li>
+ <li>This is better than the Geeks4Geeks tutorial: <a href="https://www.101computing.net/breakout-tutorial-using-pygame-getting-started/">Breakout Tutorial Using Python</a></li>
   <li>Geeks for Geeks Article: <a href="https://www.geeksforgeeks.org/create-breakout-game-using-python/">Create Breakout Game using Python</a></li>
   <li>OrkSlayer GameDev: <a href="https://www.youtube.com/watch?v=vR0oxxDsWN0">Adjust Transparency with Alpha Channels</a></li>
   <li>MakeUseOf: <a href="https://www.makeuseof.com/design-and-create-levels-in-pygame/">Design and Create Levels in Pygame</a></li>
