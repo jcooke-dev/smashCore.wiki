@@ -11,6 +11,10 @@
   <li>MakeUseOf: <a href="https://www.makeuseof.com/design-and-create-levels-in-pygame/">Design and Create Levels in Pygame</a></li>
 </ul>
 
+<h2>Testing</h2>
+<ul>
+  <li><a href="https://docs.python.org/3/library/unittest.html">Unit Tests</a>: We should be writing and updating unit tests as we go to ensure when code is changed nothing breaks</li>
+</ul>
 <h2>Code Analysis/Security</h2>
 <ul>
   <li><a href="https://bandit.readthedocs.io/en/latest/">Bandit</a></li>
